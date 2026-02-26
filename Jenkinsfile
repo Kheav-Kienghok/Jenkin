@@ -12,6 +12,7 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Building Project...'
+                echo 'Add some change to the build'
             }
         }
 
